@@ -14,7 +14,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 
 | Licenza | Crate |
 |---|---|
-| MIT License | 464 |
+| MIT License | 466 |
 | Unicode License v3 | 20 |
 | ISC License | 18 |
 | Apache License 2.0 | 8 |
@@ -56,8 +56,8 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | base64 | 0.22.1 | MIT OR Apache-2.0 | https://github.com/marshallpierce/rust-base64 |
 | base64 | 0.23.1 | MIT OR Apache-2.0 | https://github.com/marshallpierce/rust-base64 |
 | base64ct | 1.8.3 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats |
-| bit-set | 0.8.0 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-set |
-| bit-vec | 0.8.0 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec |
+| bit-set | 0.11.1 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec |
+| bit-vec | 0.10.1 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec |
 | bitflags | 2.13.2 | MIT OR Apache-2.0 | https://github.com/bitflags/bitflags |
 | blake2 | 0.11.0 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
 | block-buffer | 0.10.4 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils |
@@ -70,8 +70,8 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | byteorder | 1.5.0 | Unlicense OR MIT | https://github.com/BurntSushi/byteorder |
 | bytes | 1.12.1 | MIT | https://github.com/tokio-rs/bytes |
 | camino | 1.2.6 | MIT OR Apache-2.0 | https://github.com/camino-rs/camino |
-| cargo-platform | 0.1.9 | MIT OR Apache-2.0 | https://github.com/rust-lang/cargo |
-| cargo_metadata | 0.19.2 | MIT | https://github.com/oli-obk/cargo_metadata |
+| cargo-platform | 0.3.5 | MIT OR Apache-2.0 | https://github.com/rust-lang/cargo |
+| cargo_metadata | 0.23.1 | MIT | https://github.com/oli-obk/cargo_metadata |
 | cargo_toml | 1.0.1 | Apache-2.0 OR MIT | https://gitlab.com/lib.rs/cargo_toml |
 | cc | 1.9.0 | MIT OR Apache-2.0 | https://github.com/rust-lang/cc-rs |
 | cesu8 | 1.1.0 | Apache-2.0 OR MIT | https://github.com/emk/cesu8-rs |
@@ -100,7 +100,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | crypto-bigint | 0.7.10 | Apache-2.0 OR MIT | https://github.com/RustCrypto/crypto-bigint |
 | crypto-common | 0.1.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
 | crypto-common | 0.2.2 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
-| cssparser | 0.37.0 | MPL-2.0 | https://github.com/servo/rust-cssparser |
+| cssparser | 0.38.0 | MPL-2.0 | https://github.com/servo/rust-cssparser |
 | cssparser-macros | 0.7.1 | MPL-2.0 | https://github.com/servo/rust-cssparser |
 | csv | 1.4.0 | Unlicense OR MIT | https://github.com/BurntSushi/rust-csv |
 | csv-core | 0.1.13 | Unlicense OR MIT | https://github.com/BurntSushi/rust-csv |
@@ -121,7 +121,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | dirs | 7.0.0 | MIT OR Apache-2.0 | https://codeberg.org/dirs/dirs-rs |
 | dirs-sys | 0.5.0 | MIT OR Apache-2.0 | https://github.com/dirs-dev/dirs-sys-rs |
 | displaydoc | 0.2.7 | MIT OR Apache-2.0 | https://github.com/yaahc/displaydoc |
-| dom_query | 0.28.0 | MIT | https://github.com/niklak/dom_query |
+| dom_query | 0.30.1 | MIT | https://github.com/niklak/dom_query |
 | dotenvy | 0.15.7 | MIT | https://github.com/allan2/dotenvy |
 | dpi | 0.1.2 | Apache-2.0 AND MIT | https://github.com/rust-windowing/winit |
 | dtoa | 1.0.11 | MIT OR Apache-2.0 | https://github.com/dtolnay/dtoa |
@@ -141,7 +141,12 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | event-listener | 5.4.2 | Apache-2.0 OR MIT | https://github.com/smol-rs/event-listener |
 | fastrand | 2.5.0 | Apache-2.0 OR MIT | https://github.com/smol-rs/fastrand |
 | fdeflate | 0.3.7 | MIT OR Apache-2.0 | https://github.com/image-rs/fdeflate |
+| fearless_simd | 1.4.0 | Apache-2.0 OR MIT | https://github.com/linebender/fearless_simd |
 | ff | 0.14.0 | MIT OR Apache-2.0 | https://github.com/zkcrypto/ff |
+| filtra | 0.1.1 | Apache-2.0 OR MIT | https://github.com/LaurenzV/filtra |
+| filtra_core | 0.1.1 | Apache-2.0 OR MIT | https://github.com/LaurenzV/filtra |
+| filtra_kernels | 0.1.1 | Apache-2.0 OR MIT | https://github.com/LaurenzV/filtra |
+| filtra_types | 0.1.1 | Apache-2.0 OR MIT | https://github.com/LaurenzV/filtra |
 | find-msvc-tools | 0.1.15 | MIT OR Apache-2.0 | https://github.com/rust-lang/cc-rs |
 | flate2 | 1.1.11 | MIT OR Apache-2.0 | https://github.com/rust-lang/flate2-rs |
 | float-cmp | 0.9.0 | MIT | https://github.com/mikedilger/float-cmp |
@@ -169,7 +174,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | glob | 0.3.4 | MIT OR Apache-2.0 | https://github.com/rust-lang/glob |
 | group | 0.14.0 | MIT OR Apache-2.0 | https://github.com/zkcrypto/group |
 | h2 | 0.4.20 | MIT | https://github.com/hyperium/h2 |
-| harfrust | 0.12.0 | MIT | https://github.com/harfbuzz/harfrust |
+| harfrust | 0.16.2 | MIT | https://github.com/harfbuzz/harfrust |
 | hashbrown | 0.12.3 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown |
 | hashbrown | 0.16.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown |
 | hashbrown | 0.17.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown |
@@ -179,7 +184,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | hkdf | 0.13.0 | MIT OR Apache-2.0 | https://github.com/RustCrypto/KDFs/ |
 | hmac | 0.13.0 | MIT OR Apache-2.0 | https://github.com/RustCrypto/MACs |
 | hostname | 0.4.2 | MIT | https://github.com/djc/hostname |
-| html5ever | 0.39.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
+| html5ever | 0.40.1 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
 | http | 1.5.0 | MIT OR Apache-2.0 | https://github.com/hyperium/http |
 | http-body | 1.1.0 | MIT | https://github.com/hyperium/http-body |
 | http-body-util | 0.1.5 | MIT | https://github.com/hyperium/http-body |
@@ -218,8 +223,8 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | jni-sys | 0.4.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys |
 | jni-sys-macros | 0.4.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys |
 | js-sys | 0.3.106 | MIT OR Apache-2.0 | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys |
-| json-patch | 4.2.0 | MIT OR Apache-2.0 | https://github.com/idubrov/json-patch |
-| jsonptr | 0.7.1 | MIT OR Apache-2.0 | https://github.com/chanced/jsonptr |
+| json-patch | 5.0.0 | MIT OR Apache-2.0 | https://github.com/idubrov/json-patch |
+| jsonptr | 0.8.2 | MIT OR Apache-2.0 | https://github.com/chanced/jsonptr |
 | keyboard-types | 0.8.3 | MIT OR Apache-2.0 | https://github.com/rust-windowing/keyboard-types |
 | keyring | 3.6.3 | MIT OR Apache-2.0 | https://github.com/hwchen/keyring-rs.git |
 | kurbo | 0.13.1 | Apache-2.0 OR MIT | https://github.com/linebender/kurbo |
@@ -230,7 +235,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | litemap | 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
 | lock_api | 0.4.14 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot |
 | log | 0.4.34 | MIT OR Apache-2.0 | https://github.com/rust-lang/log |
-| markup5ever | 0.39.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
+| markup5ever | 0.40.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
 | matchers | 0.2.0 | MIT | https://github.com/hawkw/matchers |
 | matchit | 0.8.4 | MIT AND BSD-3-Clause | https://github.com/ibraheemdev/matchit |
 | md-5 | 0.11.0 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
@@ -241,7 +246,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 | https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide |
 | mio | 1.2.4 | MIT | https://github.com/tokio-rs/mio |
-| muda | 0.20.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/muda |
+| muda | 0.22.3 | Apache-2.0 OR MIT | https://github.com/tauri-apps/muda |
 | ndk | 0.9.0 | MIT OR Apache-2.0 | https://github.com/rust-mobile/ndk |
 | ndk-context | 0.1.1 | MIT OR Apache-2.0 | https://github.com/rust-windowing/android-ndk-rs |
 | ndk-sys | 0.6.0+11769913 | MIT OR Apache-2.0 | https://github.com/rust-mobile/ndk |
@@ -267,11 +272,11 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | pem | 4.0.0 | MIT | https://github.com/jcreekmore/pem-rs.git |
 | percent-encoding | 2.3.2 | MIT OR Apache-2.0 | https://github.com/servo/rust-url/ |
 | phc | 0.6.1 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats |
-| phf | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf |
-| phf_codegen | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf |
-| phf_generator | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf |
-| phf_macros | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf |
-| phf_shared | 0.13.1 | MIT | https://github.com/rust-phf/rust-phf |
+| phf | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf |
+| phf_codegen | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf |
+| phf_generator | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf |
+| phf_macros | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf |
+| phf_shared | 0.14.0 | MIT | https://github.com/rust-phf/rust-phf |
 | pico-args | 0.5.0 | MIT | https://github.com/RazrFalcon/pico-args |
 | pin-project-lite | 0.2.19 | Apache-2.0 OR MIT | https://github.com/taiki-e/pin-project-lite |
 | plist | 1.10.3 | MIT | https://github.com/ebarnard/rust-plist/ |
@@ -297,15 +302,14 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | raw-window-handle | 0.6.2 | MIT OR Apache-2.0 OR Zlib | https://github.com/rust-windowing/raw-window-handle |
 | rcgen | 0.14.10 | MIT OR Apache-2.0 | https://github.com/rustls/rcgen |
 | read-fonts | 0.39.2 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
-| read-fonts | 0.41.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
-| read-fonts | 0.46.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
+| read-fonts | 0.47.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
 | regex | 1.13.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex |
 | regex-automata | 0.4.18 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex |
 | regex-syntax | 0.8.11 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex |
 | reqwest | 0.13.5 | MIT OR Apache-2.0 | https://github.com/seanmonstar/reqwest |
-| resvg | 0.49.0 | Apache-2.0 OR MIT | https://github.com/linebender/resvg |
+| resvg | 0.51.0 | Apache-2.0 OR MIT | https://github.com/linebender/resvg |
 | rfc6979 | 0.6.0 | Apache-2.0 OR MIT | https://github.com/RustCrypto/signatures |
-| rfd | 0.17.2 | MIT | https://github.com/PolyMeilex/rfd |
+| rfd | 0.18.0 | MIT | https://github.com/PolyMeilex/rfd |
 | rgb | 0.8.53 | MIT | https://github.com/kornelski/rust-rgb |
 | ring | 0.17.14 | Apache-2.0 AND ISC | https://github.com/briansmith/ring |
 | roxmltree | 0.21.2 | MIT OR Apache-2.0 | https://github.com/RazrFalcon/roxmltree |
@@ -327,7 +331,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | schemars_derive | 0.8.22 | MIT | https://github.com/GREsau/schemars |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 | https://github.com/bluss/scopeguard |
 | sec1 | 0.8.1 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats |
-| selectors | 0.38.0 | MPL-2.0 | https://github.com/servo/stylo |
+| selectors | 0.41.0 | MPL-2.0 | https://github.com/servo/stylo |
 | semver | 1.0.28 | MIT OR Apache-2.0 | https://github.com/dtolnay/semver |
 | serde | 1.0.230 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
 | serde-untagged | 0.1.9 | MIT OR Apache-2.0 | https://github.com/dtolnay/serde-untagged |
@@ -344,7 +348,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | serde_with_macros | 3.24.0 | MIT OR Apache-2.0 | https://github.com/jonasbb/serde_with/ |
 | serialize-to-javascript | 0.1.2 | MIT OR Apache-2.0 | https://github.com/chippers/serialize-to-javascript |
 | serialize-to-javascript-impl | 0.1.2 | MIT OR Apache-2.0 | https://github.com/chippers/serialize-to-javascript |
-| servo_arc | 0.4.3 | MIT OR Apache-2.0 | https://github.com/servo/stylo |
+| servo_arc | 0.5.0 | MIT OR Apache-2.0 | https://github.com/servo/stylo |
 | sha1 | 0.10.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
 | sha1 | 0.11.0 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
 | sha2 | 0.10.9 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
@@ -359,13 +363,11 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | simplecss | 0.2.2 | Apache-2.0 OR MIT | https://github.com/linebender/simplecss |
 | siphasher | 1.0.4 | MIT OR Apache-2.0 | https://github.com/jedisct1/rust-siphash |
 | skrifa | 0.42.1 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
-| skrifa | 0.44.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
-| skrifa | 0.49.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
+| skrifa | 0.50.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
 | slab | 0.4.12 | MIT | https://github.com/tokio-rs/slab |
 | slotmap | 1.1.1 | Zlib | https://github.com/orlp/slotmap |
 | smallvec | 1.16.3 | MIT OR Apache-2.0 | https://github.com/servo/rust-smallvec |
 | socket2 | 0.6.5 | MIT OR Apache-2.0 | https://github.com/rust-lang/socket2 |
-| softbuffer | 0.4.8 | MIT OR Apache-2.0 | https://github.com/rust-windowing/softbuffer |
 | spin | 0.9.9 | MIT | https://github.com/mvdnes/spin-rs.git |
 | spki | 0.8.1 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats |
 | sqlx | 0.9.0 | MIT OR Apache-2.0 | https://github.com/launchbadge/sqlx |
@@ -377,34 +379,34 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | stable_deref_trait | 1.2.1 | MIT OR Apache-2.0 | https://github.com/storyyeller/stable_deref_trait |
 | static_vcruntime | 3.0.0 | MIT OR Apache-2.0 OR Zlib | https://github.com/ChrisDenton/static_vcruntime |
 | strict-num | 0.1.1 | MIT | https://github.com/RazrFalcon/strict-num |
-| string_cache | 0.9.0 | MIT OR Apache-2.0 | https://github.com/servo/string-cache |
-| string_cache_codegen | 0.6.1 | MIT OR Apache-2.0 | https://github.com/servo/string-cache |
+| string_cache | 0.11.0 | MIT OR Apache-2.0 | https://github.com/servo/string-cache |
+| string_cache_codegen | 0.11.2 | MIT OR Apache-2.0 | https://github.com/servo/string-cache |
 | stringprep | 0.1.5 | MIT OR Apache-2.0 | https://github.com/sfackler/rust-stringprep |
 | strsim | 0.11.1 | MIT | https://github.com/rapidfuzz/strsim-rs |
 | subsetter | 0.2.6 | MIT OR Apache-2.0 | https://github.com/typst/subsetter |
 | subtle | 2.6.1 | BSD-3-Clause | https://github.com/dalek-cryptography/subtle |
-| svgtypes | 0.16.1 | Apache-2.0 OR MIT | https://github.com/linebender/svgtypes |
+| svgtypes | 0.16.2 | Apache-2.0 OR MIT | https://github.com/linebender/svgtypes |
 | syn | 2.0.119 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn |
 | syn | 3.0.9 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn |
 | sync_wrapper | 1.0.2 | Apache-2.0 | https://github.com/Actyx/sync_wrapper |
 | synstructure | 0.14.0 | MIT | https://github.com/mystor/synstructure |
-| tao | 0.37.1 | Apache-2.0 | https://github.com/tauri-apps/tao |
+| tao | 0.38.0 | Apache-2.0 | https://github.com/tauri-apps/tao |
 | tao-macros | 0.1.4 | MIT OR Apache-2.0 | https://github.com/tauri-apps/tao |
-| tauri | 2.12.5 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-build | 2.7.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-codegen | 2.7.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-macros | 2.7.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-plugin | 2.7.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri | 2.13.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-build | 2.8.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-codegen | 2.8.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-macros | 2.8.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-plugin | 2.8.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
 | tauri-plugin-deep-link | 2.6.3 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
-| tauri-plugin-dialog | 2.8.4 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
-| tauri-plugin-fs | 2.7.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
-| tauri-plugin-opener | 2.7.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
+| tauri-plugin-dialog | 2.9.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
+| tauri-plugin-fs | 2.8.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
+| tauri-plugin-opener | 2.7.3 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
 | tauri-plugin-process | 2.4.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
 | tauri-plugin-single-instance | 2.5.5 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
 | tauri-plugin-updater | 2.14.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/plugins-workspace |
-| tauri-runtime | 2.12.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-runtime-wry | 2.12.3 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
-| tauri-utils | 2.10.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-runtime | 2.13.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-runtime-wry | 2.14.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
+| tauri-utils | 2.11.1 | Apache-2.0 OR MIT | https://github.com/tauri-apps/tauri |
 | tauri-winres | 0.3.7 | MIT | https://github.com/tauri-apps/winres |
 | tauri-winrt-notification | 0.8.1 | MIT OR Apache-2.0 | https://github.com/tauri-apps/winrt-notification |
 | tempfile | 3.27.0 | MIT OR Apache-2.0 | https://github.com/Stebalien/tempfile |
@@ -462,13 +464,13 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | untrusted | 0.9.0 | ISC | https://github.com/briansmith/untrusted |
 | url | 2.5.9 | MIT OR Apache-2.0 | https://github.com/servo/rust-url |
 | urlpattern | 0.6.0 | MIT | https://github.com/denoland/rust-urlpattern |
-| usvg | 0.49.0 | Apache-2.0 OR MIT | https://github.com/linebender/resvg |
+| usvg | 0.51.0 | Apache-2.0 OR MIT | https://github.com/linebender/resvg |
 | utf8_iter | 1.0.4 | Apache-2.0 OR MIT | https://github.com/hsivonen/utf8_iter |
 | utf8parse | 0.2.2 | Apache-2.0 OR MIT | https://github.com/alacritty/vte |
 | utoipa | 6.0.0 | MIT OR Apache-2.0 | https://github.com/juhaku/utoipa |
 | utoipa-axum | 0.3.0 | MIT OR Apache-2.0 | https://github.com/juhaku/utoipa |
 | utoipa-gen | 6.0.1 | MIT OR Apache-2.0 | https://github.com/juhaku/utoipa |
-| uuid | 1.29.2 | Apache-2.0 OR MIT | https://github.com/uuid-rs/uuid |
+| uuid | 1.30.0 | Apache-2.0 OR MIT | https://github.com/uuid-rs/uuid |
 | version_check | 0.9.5 | MIT OR Apache-2.0 | https://github.com/SergioBenitez/version_check |
 | vswhom | 0.1.0 | MIT | https://github.com/nabijaczleweli/vswhom.rs |
 | vswhom-sys | 0.1.3 | MIT | https://github.com/nabijaczleweli/vswhom-sys.rs |
@@ -479,7 +481,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | wasm-bindgen-macro-support | 0.2.129 | MIT OR Apache-2.0 | https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support |
 | wasm-bindgen-shared | 0.2.129 | MIT OR Apache-2.0 | https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared |
 | web-time | 1.1.0 | MIT OR Apache-2.0 | https://github.com/daxpedda/web-time |
-| web_atoms | 0.2.6 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
+| web_atoms | 0.3.0 | MIT OR Apache-2.0 | https://github.com/servo/html5ever |
 | webview2-com | 0.39.1 | MIT | https://github.com/wravery/webview2-rs |
 | webview2-com-macros | 0.8.1 | MIT | https://github.com/wravery/webview2-rs |
 | webview2-com-sys | 0.39.1 | MIT | https://github.com/wravery/webview2-rs |
@@ -511,7 +513,7 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | wnaf | 0.14.1 | Apache-2.0 OR MIT | https://github.com/RustCrypto/elliptic-curves |
 | write-fonts | 0.48.1 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations |
 | writeable | 0.6.4 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
-| wry | 0.57.0 | Apache-2.0 OR MIT | https://github.com/tauri-apps/wry |
+| wry | 0.58.2 | Apache-2.0 OR MIT | https://github.com/tauri-apps/wry |
 | xmlwriter | 0.1.0 | MIT | https://github.com/RazrFalcon/xmlwriter |
 | yasna | 0.6.0 | MIT OR Apache-2.0 | https://github.com/qnighy/yasna.rs |
 | yoke | 0.8.3 | Unicode-3.0 | https://github.com/unicode-org/icu4x |
@@ -527,4 +529,3 @@ salvo `libsqlite3-sys`, vendorizzata in `crates/libsqlite3-sys-mc` (SQLite3 Mult
 | zlib-rs | 0.6.8 | Zlib | https://github.com/trifectatechfoundation/zlib-rs |
 | zmij | 1.0.23 | MIT | https://github.com/dtolnay/zmij |
 | zopfli | 0.8.4 | Apache-2.0 | https://github.com/zopfli-rs/zopfli |
-
