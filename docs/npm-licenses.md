@@ -1,6 +1,6 @@
 # Dipendenze npm di produzione
 
-Generato da `scripts/check-licenses.mjs --report` il 2026-11-19.
+Generato da `scripts/check-licenses.mjs --report` il 2026-12-25.
 
 | Pacchetto | Versione | Licenza | Provenienza |
 |---|---|---|---|
@@ -144,7 +144,7 @@ Generato da `scripts/check-licenses.mjs --report` il 2026-11-19.
 | react-i18next | 17.1.0 | MIT | https://github.com/i18next/react-i18next |
 | react-remove-scroll | 2.7.2 | MIT | https://github.com/theKashey/react-remove-scroll#readme |
 | react-remove-scroll-bar | 2.3.8 | MIT | https://github.com/theKashey/react-remove-scroll-bar#readme |
-| react-router | 8.5.0 | MIT | https://github.com/remix-run/react-router#readme |
+| react-router | 8.5.5 | MIT | https://github.com/remix-run/react-router#readme |
 | react-style-singleton | 2.2.3 | MIT | https://github.com/theKashey/react-style-singleton#readme |
 | rope-sequence | 1.3.4 | MIT | https://github.com/marijnh/rope-sequence#readme |
 | scheduler | 0.28.0 | MIT | https://react.dev/ |
